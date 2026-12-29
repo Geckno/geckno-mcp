@@ -1,6 +1,6 @@
 {
     "name": "@geckno/mcp",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "MCP server for Geckno: AI agents propose content changes, a person approves them before they go live.",
     "license": "MIT",
     "author": "Geckno (https://geckno.com)",

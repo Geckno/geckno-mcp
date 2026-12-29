@@ -6,7 +6,7 @@ import { GecknoError } from "./errors.ts";
 import { callTool, errorResult, toolDefinitions } from "./tools.ts";
 
 export const SERVER_NAME = "@geckno/mcp";
-export const SERVER_VERSION = "0.3.1";
+export const SERVER_VERSION = "0.3.2";
 
 /** An MCP server that offers the tools its keys allow. */
 export function createServer(client: GecknoClient): Server {
