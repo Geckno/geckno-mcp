@@ -1,0 +1,50 @@
+{
+    "name": "@geckno/mcp",
+    "version": "0.3.1",
+    "description": "MCP server for Geckno: AI agents propose content changes, a person approves them before they go live.",
+    "license": "MIT",
+    "author": "Geckno (https://geckno.com)",
+    "homepage": "https://geckno.com",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Geckno/geckno-mcp.git"
+    },
+    "bugs": {
+        "url": "https://github.com/Geckno/geckno-mcp/issues"
+    },
+    "keywords": [
+        "mcp",
+        "mcp-server",
+        "modelcontextprotocol",
+        "geckno",
+        "content-approval",
+        "human-in-the-loop"
+    ],
+    "type": "module",
+    "bin": {
+        "geckno-mcp": "dist/bin.js"
+    },
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=20.11"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json",
+        "typecheck": "tsc -p tsconfig.json",
+        "test": "vitest run",
+        "prepack": "npm run build"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "1.32.3"
+    },
+    "devDependencies": {
+        "@types/node": "25.9.12",
+        "typescript": "5.9.3",
+        "vitest": "4.1.12"
+    }
+}
